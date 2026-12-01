@@ -85,6 +85,7 @@ A curated, regularly updated directory of **400+ essential tools, frameworks, an
 
 - [Figma](https://www.figma.com) — Collaborative interface design and prototyping standard. ([Review & Alternatives](https://bbsuu.com/en/tool/figma))
 - [Penpot](https://penpot.app) — Open-source SVG/CSS-native design tool for design & dev teams. ([Review & Alternatives](https://bbsuu.com/en/tool/penpot))
+- [Kite (kite.new)](https://kite.new) — Agent-first design canvas with Figma-class editing; Claude, Cursor or Codex draw editable layers through a hosted MCP server. Free plan.
 - [Framer](https://www.framer.com) — Visual web builder with spring animations and CMS. ([Review & Alternatives](https://bbsuu.com/en/tool/framer))
 - [Lucide](https://lucide.dev) — Clean, tree-shakable open-source SVG icon library. ([Review & Alternatives](https://bbsuu.com/en/tool/lucide))
 - [Phosphor Icons](https://phosphoricons.com) — Flexible multi-weight icon family for interfaces. ([Review & Alternatives](https://bbsuu.com/en/tool/phosphor-icons))
