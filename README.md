@@ -90,6 +90,7 @@ A curated, regularly updated directory of **400+ essential tools, frameworks, an
 - [Phosphor Icons](https://phosphoricons.com) — Flexible multi-weight icon family for interfaces. ([Review & Alternatives](https://bbsuu.com/en/tool/phosphor-icons))
 - [Motion](https://motion.dev) — Production-ready animation library for React and JavaScript. ([Review & Alternatives](https://bbsuu.com/en/tool/framer-motion))
 - [Mobbin](https://mobbin.com) — Real-world mobile and web UI/UX design pattern library. ([Review & Alternatives](https://bbsuu.com/en/tool/mobbin))
+- [FrameSprite](https://www.framesprite.com/) — AI sprite sheet and animation generator with automatic background removal and pixel-perfect GIF/PNG export.
 
 ## Developer Productivity
 
