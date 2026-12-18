@@ -35,6 +35,7 @@ A curated, regularly updated directory of **400+ essential tools, frameworks, an
 - [n8n](https://n8n.io) — Fair-code workflow automation platform with native AI agent nodes. ([Review & Alternatives](https://bbsuu.com/en/tool/n8n))
 - [Dify](https://dify.ai) — Open-source LLM app development and RAG orchestration platform. ([Review & Alternatives](https://bbsuu.com/en/tool/dify))
 - [Langfuse](https://langfuse.com) — Open-source LLM observability, tracing, and prompt management. ([Review & Alternatives](https://bbsuu.com/en/tool/langfuse))
+- [Orkas](https://github.com/Orkas-AI/Orkas) — Open-source desktop workspace that coordinates coding assistants and specialist agents around local project files.
 
 ## Dev & Serverless Infrastructure
 
