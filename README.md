@@ -108,6 +108,7 @@ A curated, regularly updated directory of **400+ essential tools, frameworks, an
 - [tldraw](https://www.tldraw.com) — Infinite canvas whiteboard for architecture diagrams and wireframes. ([Review & Alternatives](https://bbsuu.com/en/tool/tldraw))
 - [Mermaid Live Editor](https://mermaid.live) — Diagram-as-code flowcharts and sequence diagrams in the browser. ([Review & Alternatives](https://bbsuu.com/en/tool/mermaid-live))
 - [IT-Tools](https://it-tools.tech) — Collection of handy client-side developer utilities. ([Review & Alternatives](https://bbsuu.com/en/tool/it-tools))
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free Whatnot seller fee calculator by category and four-week sales tier, with payout and break-even price; no sign-up.
 
 ---
 
